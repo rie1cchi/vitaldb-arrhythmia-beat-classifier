@@ -1,0 +1,5 @@
+class_weight,features,mean_f1,std,fold1,fold2,fold3,fold4,fold5
+None,4 features,0.57,0.022,0.566,0.602,0.563,0.581,0.536
+None,8 features,0.712,0.037,0.707,0.713,0.76,0.733,0.648
+balanced,4 features,0.614,0.015,0.592,0.626,0.619,0.601,0.631
+balanced,8 features,0.748,0.019,0.764,0.748,0.767,0.715,0.745
