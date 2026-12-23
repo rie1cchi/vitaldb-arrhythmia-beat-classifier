@@ -9,7 +9,7 @@ A learning project built with numpy, pandas and scikit-learn.
   (PhysioNet, CC BY 4.0): 482 surgical patients, lead II ECG at 500 Hz, beat and rhythm labels
   validated by anesthesiologists. Waveforms are downloaded with the `vitaldb` package using the
   case IDs in the annotation files. The raw data is not included in this repo.
-- This project uses a sample of **118 patients, 156,772 beats**:
+- This project uses a sample of **120 patients, 159,097 beats**:
   N 103,481 (66.0%), S 49,967 (31.9%), V 3,324 (2.1%). V beats come from 60 patients, and
   8 patients hold about 60% of them.
 - Each beat is a 0.6 s window (300 samples) around the annotated R-peak, z-scored per window.
