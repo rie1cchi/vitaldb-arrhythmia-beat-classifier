@@ -1,6 +1,6 @@
 # ECG beat classification (N / S / V) on the VitalDB Arrhythmia Database
 
-**Results:** in patient-wise 5-fold cross-validation on 240 patients (310,181 beats), gradient-boosted trees on rhythm-timing, amplitude and waveform features reach **0.916 macro-F1**. Logistic regression on the same features reaches 0.851, and always predicting the majority class reaches 0.271. These are development results. A set of 120 held-out test patients is fixed but **has not been scored yet**; the final numbers will replace these once all models are done.
+**Results:** in patient-wise 5-fold cross-validation on 240 patients (310,181 beats), gradient-boosted trees on rhythm-timing, amplitude and waveform features reach 0.916 macro-F1. Logistic regression on the same features reaches 0.851, and always predicting the majority class reaches 0.271. These are development results. A set of 120 held-out test patients is fixed but has not been scored yet; the final numbers will replace these once all models are done.
 
 This is a learning project: one dataset, one ECG lead, and development results only.
 
