@@ -34,6 +34,6 @@ Gradient boosting per class (F1): N 0.963, S 0.904, V 0.882.
 
 ## Run it
 
-Open `notebooks/ecg_beat_classification.ipynb` in Google Colab and run the cells in order. The number of development patients is set by `N_DEV`.
+Open `notebooks/ecg_beat_classification.ipynb` in Google Colab and run the cells in order; the number of development patients is set by `N_DEV`.
 
 Data: Eun D, Shim K, Lee H, et al. VitalDB Arrhythmia Database v1.0.0. PhysioNet. https://doi.org/10.13026/axd6-wm13 (CC BY 4.0)
