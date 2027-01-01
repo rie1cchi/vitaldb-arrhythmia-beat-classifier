@@ -1,6 +1,6 @@
 # ECG heartbeat classification
 
-I built a classifier that labels each heartbeat in an ECG as normal (N), supraventricular (S) or ventricular (V). This classifier uses the VitalDB Arrhythmia Database (lead II, 500 Hz, 482 surgical patients). Gradient-boosted trees scored a 0.916 macro-F1 in cross-validation on 240 patients (310,181 beats). Logistic regression scored 0.851 on the same features, and a dummy classifier always guessing "normal" scored 0.271. I have yet to score the remaining held-out test patients, so these reflect development numbers rather than final results. 
+I built a classifier that labels each heartbeat in an ECG as normal (N), supraventricular (S) or ventricular (V). This classifier uses the VitalDB Arrhythmia Database (lead II, 500 Hz, 482 surgical patients). Gradient-boosted trees scored a 0.916 macro-F1 in cross-validation on 240 patients (310,181 beats). Logistic regression scored 0.851 on the same features, while a dummy classifier that always guesses "normal" scored 0.271. I have yet to score the remaining held-out test patients, so these reflect development numbers rather than final results. 
 
 ## Test strategy details
 
